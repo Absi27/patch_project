@@ -1,0 +1,18 @@
+
+PLAY [Apply security updates to Linux servers] *********************************
+
+TASK [Gathering Facts] *********************************************************
+ok: [localhost]
+
+TASK [Update apt cache] ********************************************************
+ok: [localhost]
+
+TASK [Upgrade all packages] ****************************************************
+ok: [localhost]
+
+TASK [Log results] *************************************************************
+ok: [localhost]
+
+PLAY RECAP *********************************************************************
+localhost                  : ok=4    changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+

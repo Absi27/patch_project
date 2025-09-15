@@ -1,0 +1,16 @@
+- name: Apply security updates to Linux servers
+  hosts: linux_servers
+  become: yes
+  tasks:
+    - name: Update apt cache
+      apt:
+        update_cache: yes
+    - name: Upgrade all packages
+      apt:
+        upgrade: dist
+      register: result
+    - name: Log results
+      copy:
+        content: "{{ result }}"
+        dest: "/tmp/patch_result.log"
+      delegate_to: localhost

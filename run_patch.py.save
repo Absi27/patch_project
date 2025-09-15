@@ -1,0 +1,4 @@
+sudo apt update && sudo apt upgrade -y
+sudo apt install python3-pip ansible git -y
+pip3 install requestsimport onsible-playbook -i inventory.ini patch_os.yml >> patch_audit.log 2>&1")
+print("Audit-Trail gespeichert in patch_audit.log")
